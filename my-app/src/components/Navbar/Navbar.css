@@ -49,9 +49,9 @@
     padding-right: 75px;    
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 768px) {
     .nav {
         padding: 20px 15px;
         margin-right: -28px;
-    }
-}
+    } 
+ }

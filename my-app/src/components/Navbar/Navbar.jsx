@@ -14,8 +14,8 @@ function Navbar() {
     <nav className="nav">
       <img className="navbar-logo" src={TrailLogo2} alt="Trail logo" />
 
-      <button className="navbar-hamburger" type="button" onClick={toggleMenu} aria-label="Toggle navigation menu">
-        <Menu size={28}/>
+      <button className="navbar-hamburger-button" type="button" onClick={toggleMenu} aria-label="Toggle navigation menu">
+        <Menu className="navbar-hamburger-icon" size={28}/>
       </button>
 
       <div className="navbar-buttons">

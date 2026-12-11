@@ -55,3 +55,16 @@
         margin-right: -28px;
     } 
  }
+
+ .navbar-hamburger-icon{
+    color: white;
+ }
+
+ .navbar-hamburger-button {
+    background-color: transparent;
+    border: none;
+    display: none;
+ }
+
+
+

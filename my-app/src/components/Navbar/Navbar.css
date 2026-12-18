@@ -63,6 +63,7 @@
     .nav {
         padding: 20px 15px;
         margin-right: -28px;
+        position: relative;
     }
 
     .navbar-hamburger-button {
@@ -75,6 +76,14 @@
 
     .navbar-buttons {
         display: none;
+    }
+
+    .navbar-buttons.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        right: 15px;
     }
  }
 

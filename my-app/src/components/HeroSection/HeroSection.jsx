@@ -1,16 +1,21 @@
 import React from "react";
 import "./HeroSection.css";
+import HeroText from "../HeroText/HeroText";
+import BudgetPreview from "../BudgetPreview/BudgetPreview";
 
 function HeroSection() {
     
     return (
         <section className="hero">
+            
             <div className="hero-left">
-                Hero Text
+                <HeroText/>
             </div>
+            
             <div className="hero-right">
-                Budget Preview
+                <BudgetPreview/>
             </div>
+            
         </section>
     );
 

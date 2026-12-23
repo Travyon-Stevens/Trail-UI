@@ -9,11 +9,9 @@
     margin-bottom: 24px;
 }
 
-.hero-text p {
+.hero-text-subtitle {
     font-size: 20px;
-    font-weight: 500;
-    line-height: 1.7;
-    margin-bottom: 40px;
+    font-weight:500;
 }
 
 .hero-text button{

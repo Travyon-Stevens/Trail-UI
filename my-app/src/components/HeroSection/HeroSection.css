@@ -2,10 +2,13 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: black;
-
+    background: linear-gradient(
+        180deg, 
+        #050505 80%,
+        #363636 90%,
+        #666666 100%
+    );
     min-height: 80vh;
-
     padding: 0 80px;
 }
 

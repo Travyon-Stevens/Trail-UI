@@ -4,18 +4,21 @@
 
 .hero-text h1{
     font-size: 64px;
-    font-weight: 700;
+    font-weight: 575;
     line-height: 1.1;
     margin-bottom: 24px;
+    color: white;
 }
 
 .hero-text-subtitle {
     font-size: 20px;
     font-weight:600;
+    color: white;
 }
 
 .hero-text-description {
-    font-weight: 425;
+    font-weight: 475;
     max-width: 600px;
+    color: white;
 }
 

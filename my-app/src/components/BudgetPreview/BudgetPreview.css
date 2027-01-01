@@ -3,5 +3,11 @@
     padding: 30px;
     border-radius: 20px;
     color: white;
-    background-color: #1A1A1A;
+    background: linear-gradient(
+        130deg, 
+        #050505 80%,
+        #363636 90%,
+        #666666 100%
+    );
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 84);
 }
